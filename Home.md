@@ -8,7 +8,7 @@
 Aquí podrá encontrar toda la información relacionada con el desarrollo del proyecto **Conta-2** como también de toda su documentación y diversos artefactos que sirven de guía para entender el funcionamiento y diseño de este.
 
 ## Contenido :bookmark_tabs:
-1. [Panorama General](../1.-Panorama-General)
+1. [Panorama General](../wiki/1.-Panorama-General)
    1. [Formulación del Proyecto]()
    2. [Definición de Stakeholders]() 
    3. [Objetivos Generales]()
