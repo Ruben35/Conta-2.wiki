@@ -30,3 +30,5 @@ Aquí podrá encontrar toda la información relacionada con el desarrollo del pr
    1. [Lenguajes de Programación](../wiki/6.-Herramientas-de-Software-Empleadas#lenguajes-de-programación-speech_balloon)
    2. [Tecnologías y Librerías](../wiki/6.-Herramientas-de-Software-Empleadas#tecnologías-y-librerías-books)
    3. [Software Empleado](../wiki/6.-Herramientas-de-Software-Empleadas#software-empleado-space_invader)
+7. [Diagrama de Clases]()
+8. [Diagrama de Paquetes]()
