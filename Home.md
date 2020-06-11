@@ -38,3 +38,7 @@ Aquí podrá encontrar toda la información relacionada con el desarrollo del pr
 9. [Diagrama de Clases](../wiki/9.-Diagrama-de-Clases)
 10. [Diagrama de Paquetes](../wiki/10.-Diagrama-de-Paquetes)
 11. [Diagramas de Actividades](../wiki/11.-Diagramas-de-Actividades)
+12. [Modelo de Diseño](../wiki/10.-Modelo-de-Diseño)
+   1. [Análisis de Robustez](..)
+   2. [Diagramas de Comunicación](..)
+   3. [Diagramas de Secuencia](..)
