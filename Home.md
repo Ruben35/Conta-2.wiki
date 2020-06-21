@@ -9,11 +9,12 @@ Aquí podrá encontrar toda la información relacionada con el desarrollo del pr
 
 ## Contenido :bookmark_tabs:
 1. [Panorama General](../wiki/1.-Panorama-General)
-   1. [Formulación del Proyecto](../wiki/1.-Panorama-General#formulación-del-proyecto-page_with_curl)
-   2. [Definición de Stakeholders](../wiki/1.-Panorama-General#definición-de-stakeholders-busts_in_silhouette) 
-   3. [Objetivos Generales](../wiki/1.-Panorama-General#objetivos-generales-clipboard)
-   4. [Objetivos Específicos](../wiki/1.-Panorama-General#objetivos-específicos-dart)
-   5. [Productos & Subproductos](../wiki/1.-Panorama-General#productos--subproductos-rocket)
+   1. [Problemática a Resolver](../wiki/1.-Panorama-General#problemática-a-resolver-mag)
+   2. [Formulación del Proyecto](../wiki/1.-Panorama-General#formulación-del-proyecto-page_with_curl)
+   3. [Definición de Stakeholders](../wiki/1.-Panorama-General#definición-de-stakeholders-busts_in_silhouette) 
+   4. [Objetivos Generales](../wiki/1.-Panorama-General#objetivos-generales-clipboard)
+   5. [Objetivos Específicos](../wiki/1.-Panorama-General#objetivos-específicos-dart)
+   6. [Productos & Subproductos](../wiki/1.-Panorama-General#productos--subproductos-rocket)
 2. [Reglas del Negocio](../wiki/2.-Reglas-del-Negocio)
 3. [Requerimientos](../wiki/3.-Requerimientos)
    1. [Requerimientos Funcionales](../wiki/3.-Requerimientos#requerimientos-funcionales-wrench)
